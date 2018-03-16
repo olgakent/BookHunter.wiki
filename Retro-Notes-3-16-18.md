@@ -6,9 +6,9 @@
 * TBA 
 
 ##  What should we KEEP doing?
-* Researching the following technologies:
-a. Email registration exclusive to Hunter
-b. Database implementation (local or cloud for testing purposes)
+* Researching the following technologies:  
+a. Email registration exclusive to Hunter . 
+b. Database implementation (local or cloud for testing purposes) . 
 * Delegating User Stories to finish our sprints 
 * Keep rocking' the scrum reviews
 * Keep accumulating experience with Git / GitHub ( even small pull requests for learning purposes )
